@@ -29,6 +29,7 @@ Supported by: [GuardRails.io](https://www.guardrails.io)
 - [NWebsec](https://github.com/NWebsec/NWebsec) - Security libraries for ASP.NET.
 - [AspNetSaml](https://github.com/jitbit/AspNetSaml) - SAML client library, allows adding SAML single-sign-on to your ASP.NET app.
 - [AspNetCoreRateLimit](https://github.com/stefanprodan/AspNetCoreRateLimit) - Package that will let you set rate limits for your .NET Core Api.
+- [Abblix OIDC Server](https://github.com/Abblix/Oidc.Server) - OpenID Foundation certified OAuth 2.0 and OpenID Connect server library for ASP.NET Core.
 
 ## Static Code Analysis
 
