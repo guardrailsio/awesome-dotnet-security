@@ -70,6 +70,7 @@ Supported by: [GuardRails.io](https://www.guardrails.io)
 - [Security Headers](https://andrewlock.net/adding-default-security-headers-in-asp-net-core/) - Adding Default Security Headers in .NET Core.
 - [The ASP.NET Core security headers guide](https://blog.elmah.io/the-asp-net-core-security-headers-guide/) - Another take on adding security headers in ASP.NET Core.
 - [Security Best Practices for ASP.NET MVC](https://jamilhallal.blogspot.com/2021/08/building-secure-aspnet-mvc-web.html) - Building Secure ASP.NET MVC Web Applications.
+- [.NET Banker's Rounding vs SQL Server Cutover Drift](https://quorumproof.com/blog/dotnet-bankers-rounding-cutover-bug/) - Analysis and MIT offline verifier for catching silent midpoint rounding mismatches between .NET and SQL Server.
 
 # Other
 
