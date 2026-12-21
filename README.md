@@ -29,6 +29,7 @@ Supported by: [GuardRails.io](https://www.guardrails.io)
 - [NWebsec](https://github.com/NWebsec/NWebsec) - Security libraries for ASP.NET.
 - [AspNetSaml](https://github.com/jitbit/AspNetSaml) - SAML client library, allows adding SAML single-sign-on to your ASP.NET app.
 - [AspNetCoreRateLimit](https://github.com/stefanprodan/AspNetCoreRateLimit) - Package that will let you set rate limits for your .NET Core Api.
+- [OneCrypto](https://recursiveai.org/onecrypto/) - Cryptography library for .NET in C#: OpenPGP, CMS and S/MIME, X.509, PAdES/XAdES/CAdES signatures, age, minisign and Sigstore verification, post-quantum algorithms, and Ed25519, X25519 and Argon2.
 
 ## Static Code Analysis
 
